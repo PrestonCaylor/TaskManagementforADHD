@@ -1,0 +1,3 @@
+C:\Users\prest\source\repos\TaskManage\TaskManage\x64\Release\TaskManage.vcxproj.AssemblyReference.cache
+C:\Users\prest\source\repos\TaskManage\TaskManage\x64\Release\TaskManage.MyForm.resources
+C:\Users\prest\source\repos\TaskManage\TaskManage\x64\Release\TaskManage.vcxproj.GenerateResource.cache
